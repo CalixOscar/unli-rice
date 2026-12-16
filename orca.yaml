@@ -1,0 +1,7 @@
+# Orca runs this once in every new workspace for this project. Agents wait for it to finish.
+# The Xcode project is generated, not stored in git, so a fresh copy has none until this runs.
+scripts:
+  setup: |
+    set -e
+    xcodegen generate
+setupAgentStartupPolicy: wait-for-setup
